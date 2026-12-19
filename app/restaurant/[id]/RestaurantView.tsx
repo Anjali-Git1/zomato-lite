@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Stars } from "@/components/Stars";
 
@@ -99,6 +100,17 @@ export function RestaurantView({ restaurantId }: { restaurantId: string }) {
         <p className="mt-2 text-sm text-muted">
           {data.cuisine} · {data.area}
         </p>
+        <div className="mt-8 overflow-hidden rounded-2xl border border-line bg-surface">
+          <Image
+            src="/ludhiana-burrito.png"
+            alt="A grilled burrito cut open to show spiced paneer, red onion and herbs."
+            width={382}
+            height={270}
+            priority
+            sizes="(max-width: 608px) 100vw, 512px"
+            className="h-auto w-full object-cover"
+          />
+        </div>
       </header>
 
       <section aria-label="Rating" className="mt-12 flex items-end gap-4">
