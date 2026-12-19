@@ -106,7 +106,7 @@ export function RestaurantView({ restaurantId }: { restaurantId: string }) {
             alt="A grilled burrito cut open to show spiced paneer, red onion and herbs."
             width={382}
             height={270}
-            priority
+            unoptimized
             sizes="(max-width: 608px) 100vw, 512px"
             className="h-auto w-full object-cover"
           />
